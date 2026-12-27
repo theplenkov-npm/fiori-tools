@@ -3,11 +3,11 @@
     "default": {
       "runner": "nx-cloud",
       "options": {
-        "cacheableOperations": [],
-        "accessToken": "ZWY0MWQyNmEtMjliYy00MzhhLTgxMjEtZjVlODE1ZmNkMDg4fHJlYWQtd3JpdGU="
+        "cacheableOperations": []
       }
     }
   },
+  "nxCloudId": "64b546166076e12694925531",
   "affected": {
     "defaultBase": "main"
   },
